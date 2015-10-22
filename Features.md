@@ -48,3 +48,7 @@
 - provide users with a glossary of budget terms
 - provide users with analysis of budget
 - engage users with a Balance the Budget challenge
+
+## Forkability
+- take steps to make it easier to fork for other governments, like placing Oakland-specific attributes in a config file, inline documentation, etc. 
+  -  
