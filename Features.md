@@ -1,6 +1,6 @@
 # Current and Desired Features
 
-"Current" means as of today. Some features are already present, and may or may not be desirable in the future. Other features were requested in user testing or discovered in a competitor analysis of other municipalities' open budget sites.
+"Current" means as of October 2015. Some features are already present, and may or may not be desirable in the future. Other features were requested in user testing or discovered in a competitor analysis of other municipalities' open budget sites.
 
 ## All Pages
 - display OBO branding (e.g., logo)
