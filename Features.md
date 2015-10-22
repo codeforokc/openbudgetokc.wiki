@@ -40,7 +40,7 @@
 - provide users with stories related to Oakland's budget
 
 ## About and other static pages
-- upgrade content
+- provide users with up-to-date content
 
 ## Other or Not Sure
 - enable users to subscribe to different levels of notifications
