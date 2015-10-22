@@ -1,6 +1,6 @@
 # Current and Desired Features
 
-"Current" means as of today. Some features are already present, and may or may not be desirable in the future. Other features were requested in user testing or discovered in a competitor analysis of other municipalities' open budget sites. Initial author (Felicia aka nydame) has made every attempt to phrase features so that they begin with verbs.
+"Current" means as of today. Some features are already present, and may or may not be desirable in the future. Other features were requested in user testing or discovered in a competitor analysis of other municipalities' open budget sites.
 
 ## All Pages
 - display OBO branding (e.g., logo)
