@@ -44,8 +44,8 @@
 
 ## Other or Not Sure
 - enable users to subscribe to different levels of notifications
-- show that "actuals data" as they are updated monthly
-- provide users with a glossary of budget terms
+- show "actuals data" as they are updated monthly
+- provide users with a [Glossary of Budget Terms](https://github.com/openoakland/openbudgetoakland/wiki/Glossary-of-Terms)
 - provide users with analysis of budget
 - engage users with a Balance the Budget challenge
 
