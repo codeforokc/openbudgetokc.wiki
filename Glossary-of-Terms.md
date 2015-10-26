@@ -1,42 +1,45 @@
-- **adopted budget.** 
-- **aggregate.** 
-- **baseline development.**
-- **budget cycle.** 
-- **Budget Process Transparency Ordinance.** 
-- **budget.** 
-- **budget cycle.** 
-- **business license tax.** _revenue source._ 
-- **capital improvement projects.** 
-- **cash flow.** 
-- **debt service.** 
-- **expenditure.** 
-- **fines and penalties.** _revenue source._ 
-- **Five-Year Forecast.**  
-- **fund.** A "fund" is like a government's bank account. Funds come with rules that limit what moneys can be put in them and where the money can go. See: interfund transfer, general fund, non-discretionary fund. 
-- **fiscal year.** 
-- **gas tax.** _revenue source._ 
-- **general fund.** 
-- **grants and subsidies.** _revenue source._ 
-- **interest income.** _revenue source._ 
-- **interfund transfers.** _revenue source._ 
-- **internal service funds.** _revenue source._ 
-- **licenses and permits.** _revenue source._ 
-- **local tax.** _revenue source._ 
-- **Midcycle Budget Amendment.** 
-- **miscellaneous revenue.** _revenue source._ 
-- **non-discretionary fund.** 
-- **Oakland's Budget Office.** 
-- **OpenOakland.** [OpenOakland](https://www.openoakland.org/) is the volunteer-led not-for-profit group that builds and runs Open Budget Oakland. 
-- **parking tax.** _revenue source._ 
-- **property tax.** _revenue source._ 
-- **real estate transfer tax.** _revenue source._ 
-- **revenue.** 
-- **sales tax.** _revenue source._ 
-- **service charges.** _revenue source._ 
-- **State of the Budget.** 
-- **Statement of Councilmember Priorities.** 
-- **transfers from fund balance.** _revenue source._ 
-- **transient occupancy tax.** _revenue source._ 
-- **treemap.** A treemap is a chart style that shows how money is spent within a category. _link._
-- **utility consumption tax.** _revenue source._ 
-- **Year-Round Budget Amendments.** 
+- edit here: https://docs.google.com/spreadsheets/d/1HUdqEj1LHq4Ndx2I0gK9ebM8mF-toHp23sCNb59PfvE/edit?usp=sharing 
+- paste below
+-----
+- **adopted budget**. _._   
+- **aggregate**. _visualization._   
+- **baseline development**. _._   
+- **budget cycle**. _accounting term._   
+- **Budget Process Transparency Ordinance**. _._   
+- **budget**. _accounting term._   
+- **budget cycle**. _accounting term._   
+- **business license tax**. _revenue source._   
+- **capital improvement projects**. _accounting term._   
+- **cash flow**. _accounting term._   
+- **debt service**. _accounting term._   
+- **expenditure**. _accounting term._   
+- **fines and penalties**. _revenue source._   
+- **Five-Year Forecast**. _._   
+- **fund**. _accounting term._ A "fund" is like a government's bank account. Funds come with rules that limit what moneys can be put in them and where the money can go. Related: interfund transfer, general fund, non-discretionary fund. 
+- **fiscal year**. _accounting term._   
+- **gas tax**. _revenue source._   
+- **general fund**. _accounting term._   
+- **grants and subsidies**. _revenue source._   
+- **interest income**. _revenue source._   
+- **interfund transfers**. _revenue source._   
+- **internal service funds**. _revenue source._   
+- **licenses and permits**. _revenue source._   
+- **local tax**. _revenue source._   
+- **Midcycle Budget Amendment**. _._   
+- **miscellaneous revenue**. _revenue source._   
+- **non-discretionary fund**. _accounting term._   
+- **Oakland's Budget Office**. _._   
+- **OpenOakland**. _._ OpenOakland is the volunteer-led not-for-profit group that builds and runs Open Budget Oakland.  
+- **parking tax**. _revenue source._   
+- **property tax**. _revenue source._   
+- **real estate transfer tax**. _revenue source._   
+- **revenue**. _accounting term._   
+- **sales tax**. _revenue source._   
+- **service charges**. _revenue source._   
+- **State of the Budget**. _._   
+- **Statement of Councilmember Priorities**. _._   
+- **transfers from fund balance**. _revenue source._   
+- **transient occupancy tax**. _revenue source._   
+- **treemap**. _visualization._ A treemap is a chart style that shows how money is spent within a category. link.  
+- **utility consumption tax**. _revenue source._   
+- **Year-Round Budget Amendments**. _._   
