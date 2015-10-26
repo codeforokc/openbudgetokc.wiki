@@ -5,20 +5,21 @@
 -----
 - **adopted budget**. _._   
 - **aggregate**. _visualization._   
+- **asset**. _accounting term._ something you own  
 - **baseline development**. _._   
 - **budget cycle**. _accounting term._   
 - **Budget Process Transparency Ordinance**. _._   
 - **budget**. _accounting term._   
 - **budget cycle**. _accounting term._   
 - **business license tax**. _revenue source._   
-- **capital improvement projects**. _accounting term._   
+- **capital improvement projects**. _accounting term._ Long term or non-routine activities to add to, fix, or otherwise improve capital assets (like land, buildings, or big equipment).  
 - **cash flow**. _accounting term._   
-- **debt service**. _accounting term._   
-- **expenditure**. _accounting term._   
+- **debt service**. _accounting term._ The money needed or the money spent to pay off the principal or interest on a loan or other debt  
+- **expenditure**. _accounting term._ An amount spent on something ("that was a $2 expenditure") or the activity of spending something  
 - **fines and penalties**. _revenue source._   
 - **Five-Year Forecast**. _._   
 - **fund**. _accounting term._ A "fund" is like a government's bank account. Funds come with rules that limit what moneys can be put in them and where the money can go. Related: interfund transfer, general fund, non-discretionary fund. 
-- **fiscal year**. _accounting term._   
+- **fiscal year**. _accounting term._ Many organizations, like the City of Oakland, the State of California, and the U.S. Government, plan and record financial activities over the twelve months starting in July and ending in June of the next year. This is the "fiscal year" used in the City's budget.  
 - **gas tax**. _revenue source._   
 - **general fund**. _accounting term._   
 - **grants and subsidies**. _revenue source._   
