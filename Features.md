@@ -23,6 +23,7 @@
 - empower users to print this visualization in a print-friendly format
 - empower users to share this visualization on social media
 - show trending topics form user searches
+- **when there is an active budget process,** highlight the current status and latest information
 
 ## Data Visualization Pages
 - empower users to print any visualization in a print-friendly format
