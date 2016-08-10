@@ -27,7 +27,7 @@ tools to help connect data to graphics in intuitive ways.
 * [D3 Docs](https://github.com/d3/d3/wiki)
 
 ### Specific D3 info
-
+* [Nest](https://github.com/d3/d3-collection/blob/master/README.md#nests) is a common data structure used to turn CSV data into a hierarchical format. 
 
 ## Jade is a templating system for creating concise html
 representations in javascript.
