@@ -25,6 +25,8 @@ you have been through the readme and gotten things going.
 ## D3 is a vector graphics visualization library.  It is a set of
 tools to help connect data to graphics in intuitive ways.
 * [D3 Docs](https://github.com/d3/d3/wiki)
+### Specific D3 info
+
 
 ## Jade is a templating system for creating concise html
 representations in javascript.
