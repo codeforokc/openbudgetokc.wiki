@@ -22,21 +22,21 @@ you have been through the readme and gotten things going.
 
 # Documentation and brief descriptions of libraries we use.
 
-## D3 D3 is a vector graphics visualization library.  It is a set of
+## D3 is a vector graphics visualization library.  It is a set of
 tools to help connect data to graphics in intuitive ways.
 * [D3 Docs](https://github.com/d3/d3/wiki)
 
-## Jade Jade is a templating system for creating concise html
+## Jade is a templating system for creating concise html
 representations in javascript.
 * [jade language reference](http://jade-lang.com/reference/)
 
 
-## Harp Harp is a static site generator for javascript and node. It
+## Harp is a static site generator for javascript and node. It
 converts jade files into html, builds bundled css+js files and
 correctly serves pages up when working locally.
 * [harp docs](https://harpjs.com/docs/)
 
-## Node & npm **Node** is a serverside javascript interpreter built on
+## Node is a serverside javascript interpreter built on
 the v8 platform that google open sourced.
 
 It is shipped with **npm** the package manager for javascript. This is
