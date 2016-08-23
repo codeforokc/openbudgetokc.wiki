@@ -10,6 +10,9 @@ These are the files to use when working on new features.
 ``` 
 CODE For OKC FY<year_of_budget> Final.csv
 CODE For OKC FY<year_of_budget> Final.json
+
+c4okc_<year_of_budget>.csv
+c4okc_<year_of_budget>.json
 ```
 
 # Hierarchy of data.
